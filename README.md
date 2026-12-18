@@ -1,0 +1,37 @@
+# Ahmad Dafanda Abdullah
+
+Web Developer & IoT Engineer (Smart Spirometry) — Universitas Amikom Purwokerto. Ketua Umum Senat Mahasiswa 2026 (Legislative Leader).
+
+[Portfolio](https://aboutdafanda.vercel.app) · [GitHub](https://github.com/Ahmaddaff) · [LinkedIn](https://www.linkedin.com/in/ahmad-da-b1a960357) · [Instagram](https://www.instagram.com/siamatcuyy)
+
+## Tentang
+
+Ahmad Dafanda Abdullah adalah mahasiswa S1 Teknologi Informasi Universitas Amikom Purwokerto (NIM 24SA31A035), asal Purbalingga, Jawa Tengah. Fokus pada pengembangan web modern, rekayasa IoT untuk Smart Spirometry, dan kepemimpinan legislatif mahasiswa. Brand pribadi: AHDAVERSE.
+
+## Fokus
+
+- Web development: Next.js, React, TypeScript, Tailwind CSS
+- IoT engineering: Smart Spirometry, telemetry MQTT, simulasi Wokwi
+- Kepemimpinan: Ketua Umum Senat Mahasiswa 2026 (Legislative Leader), Ketua Pelaksana FIK Got Talent 2025, Ex-Kabid PR HMPS TI Universitas Amikom Purwokerto
+
+## Project terpilih
+
+- [web_spa](https://github.com/Ahmaddaff/web_spa) — Website personal branding SPA dengan Next.js 15, TypeScript, dan Tailwind CSS.
+- [WEB_SEMA_2026](https://github.com/Ahmaddaff/WEB_SEMA_2026) — Portal dokumen hukum SEMA Universitas Amikom Purwokerto (Vite, React, TypeScript, Tailwind CSS).
+- [web_KTI](https://github.com/Ahmaddaff/web_KTI) — Landing page jasa web dan software dengan model kontrak beli putus.
+- [aboutdafanda](https://github.com/Ahmaddaff/aboutdafanda) — Sumber website personal branding Ahmad Dafanda Abdullah.
+- [smart-spirometry-web](https://github.com/Ahmaddaff/smart-spirometry-web) — Antarmuka web untuk sistem Smart Spirometry.
+- [spiro-rakyat-web](https://github.com/Ahmaddaff/spiro-rakyat-web) — Platform web untuk publikasi dan akses spirometry.
+
+## Publikasi
+
+- Abdullah, Ahmad Dafanda, et al. (2025). Peningkatan Literasi IoT Melalui Simulasi Wokwi Bagi Siswa SMP Muhammadiyah 1 Purwokerto. *Aksi Kolektif: Jurnal Pengabdian*, 2(1), 51–57. https://glonus.org/index.php/aksikolektif/article/view/331
+- Abdullah, Ahmad Dafanda, et al. (2026). Sistem Pelaporan Kerusakan Fasilitas Kampus Berbasis Identitas Terverifikasi dan Agregasi Data untuk Prioritas Perbaikan. *Indonesian Journal of Multidisciplinary Scientific Studies*, 4(4). https://ojs.staira.ac.id/index.php/IJOMSS/article/view/959
+
+## Kontak
+
+- Email: adnafaddamha@gmail.com
+- Website: https://aboutdafanda.vercel.app
+- LinkedIn: https://www.linkedin.com/in/ahmad-da-b1a960357
+- Instagram: https://www.instagram.com/siamatcuyy
+- Smart Spirometry: https://ungu.in/smartspirometry
