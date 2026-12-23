@@ -30,7 +30,7 @@ Ahmad Dafanda Abdullah adalah mahasiswa S1 Teknologi Informasi Universitas Amiko
 ## Kontak
 
 - Email: adnafaddamha@gmail.com
-- Website: https://aboutdafanda.vercel.app
-- LinkedIn: https://www.linkedin.com/in/ahmad-da-b1a960357
+- Website: https://ahdaverse.vercel.app
+- Linkedin: https://www.linkedin.com/in/ahmad-dafanda-abdullah-687564443?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Instagram: https://www.instagram.com/siamatcuyy
-- Smart Spirometry: https://ungu.in/smartspirometry
+- Smart Spirometry: https://profilesmartspirometry.vercel.app
