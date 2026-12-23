@@ -2,7 +2,7 @@
 
 Web Developer & IoT Engineer (Smart Spirometry) — Universitas Amikom Purwokerto. Ketua Umum Senat Mahasiswa 2026 (Legislative Leader).
 
-[Portfolio](https://aboutdafanda.vercel.app) · [GitHub](https://github.com/Ahmaddaff) · [LinkedIn](https://www.linkedin.com/in/ahmad-da-b1a960357) · [Instagram](https://www.instagram.com/siamatcuyy)
+[Portfolio](https://aboutdafanda.vercel.app) · [GitHub](https://github.com/Ahmaddaff) · [LinkedIn](https://www.linkedin.com/in/ahmad-dafanda-abdullah-687564443?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [Instagram](https://www.instagram.com/siamatcuyy)
 
 ## Tentang
 
