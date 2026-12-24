@@ -4,6 +4,21 @@ Web Developer & IoT Engineer (Smart Spirometry) — Universitas Amikom Purwokert
 
 [Portfolio](https://aboutdafanda.vercel.app) · [GitHub](https://github.com/Ahmaddaff) · [LinkedIn](https://www.linkedin.com/in/ahmad-dafanda-abdullah-687564443?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [Instagram](https://www.instagram.com/siamatcuyy)
 
+## Ringkasan Proyek (5W1H)
+
+| Aspek | Keterangan |
+|---|---|
+| **What (Apa)** | Repositori profil GitHub (README-only) yang menjadi kartu nama digital Ahmad Dafanda Abdullah di github.com/Ahmaddaff. |
+| **Why (Kenapa)** | Agar siapa pun yang membuka profil GitHub langsung mendapat ringkasan identitas, fokus keahlian (web development, IoT Smart Spirometry, kepemimpinan legislatif), dan tautan ke portfolio serta media sosial tanpa harus mencari ke situs lain. |
+| **Who (Siapa)** | Ahmad Dafanda Abdullah (NIM 24SA31A035, S1 Teknologi Informasi Universitas Amikom Purwokerto, asal Purbalingga) — Web Developer, IoT Engineer, dan Ketua Umum Senat Mahasiswa 2026; ditujukan untuk rekruter, dosen, dan kolaborator. |
+| **When (Kapan)** | Dibuat 18 Desember 2026 sebagai pusat identitas profil GitHub. |
+| **Where (Di mana)** | Universitas Amikom Purwokerto; tampil otomatis di halaman profil GitHub, dengan tautan ke portfolio utama https://ahdaverse.vercel.app. |
+| **How (Bagaimana / Mekanisme)** | Satu file README.md dengan format profil: ringkasan peran, section Tentang, daftar Fokus (Next.js/React/TS/Tailwind, MQTT & Wokwi, kepemimpinan), dan tautan ke GitHub, LinkedIn, Instagram, serta website. Tidak ada kode atau build step — GitHub merender Markdown langsung di halaman profil. |
+
+**Link live:** https://ahdaverse.vercel.app
+
+---
+
 ## Tentang
 
 Ahmad Dafanda Abdullah adalah mahasiswa S1 Teknologi Informasi Universitas Amikom Purwokerto (NIM 24SA31A035), asal Purbalingga, Jawa Tengah. Fokus pada pengembangan web modern, rekayasa IoT untuk Smart Spirometry, dan kepemimpinan legislatif mahasiswa. Brand pribadi: AHDAVERSE.
