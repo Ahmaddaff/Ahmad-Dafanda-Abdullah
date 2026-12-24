@@ -31,9 +31,9 @@ Ahmad Dafanda Abdullah adalah mahasiswa S1 Teknologi Informasi Universitas Amiko
 
 ## Project terpilih
 
-- [web_spa](https://github.com/Ahmaddaff/ahdaverse) — Website personal branding SPA dengan Next.js 15, TypeScript, dan Tailwind CSS.
-- [WEB_SEMA_2026](https://github.com/Ahmaddaff/WEB_SEMA_2026) — Portal dokumen hukum SEMA Universitas Amikom Purwokerto (Vite, React, TypeScript, Tailwind CSS).
-- [web_KTI](https://github.com/Ahmaddaff/web_KTI) — Landing page jasa web dan software dengan model kontrak beli putus.
+- [Ahdaverse-Batch-2](https://github.com/Ahmaddaff/Ahdaverse-Batch-2) — Website personal branding SPA dengan Next.js 15, TypeScript, dan Tailwind CSS.
+- [WEB-SEMA-2026](https://github.com/Ahmaddaff/WEB-SEMA-2026) — Portal dokumen hukum SEMA Universitas Amikom Purwokerto (Vite, React, TypeScript, Tailwind CSS).
+- [WEB-KTI](https://github.com/Ahmaddaff/WEB-KTI) — Landing page jasa web dan software dengan model kontrak beli putus.
 - [smart-spirometry-web](https://github.com/Ahmaddaff/smart-spirometry-web) — Antarmuka web untuk sistem Smart Spirometry.
 - [spiro-rakyat-web](https://github.com/Ahmaddaff/spiro-rakyat-web) — Platform web untuk publikasi dan akses spirometry.
 
